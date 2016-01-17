@@ -1,6 +1,8 @@
 # Download v0.5.10
 [Raspberry Pi Binary package](http://download1473.mediafire.com/93www7cpe6gg/gx50xalmq6j22du/0.5.10.tar.gz)
 
+## [Live demo](http://raspchat.sibte.so/)
+
 ## Running instructions
 You can download by simply running:
 ```
