@@ -4,13 +4,9 @@
 ## [Live demo](http://raspchat.sibte.so/)
 
 ## Running instructions
-You can download by simply running:
+Once downloaded the package
 ```
-wget http://download1322.mediafire.com/cm9bc9f8jtrg/ax337ealxerx8eu/raspchat.0.5.tar.gz
-```
-Once downloaded
-```
-tar vxzf raspchat.0.5.tar.gz
+tar vxzf raspchat.0.5.[xx].tar.gz
 cd dist
 nohup ./arm-server -mode prod -bind :9090 -log /path/to/logfile.log -dbPath /path/to/db > /dev/null &
 ```
